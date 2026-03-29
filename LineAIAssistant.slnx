@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LineAIAssistant.Tests/LineAIAssistant.Tests.csproj" />
+  <Project Path="LineAIAssistant/LineAIAssistant.csproj" />
+  <Project Path="WebSearchMcpServer/WebSearchMcpServer.csproj" />
+</Solution>

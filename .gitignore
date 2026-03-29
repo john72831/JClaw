@@ -1,0 +1,33 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Test and coverage artifacts
+TestResults/
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# NuGet and package caches
+*.nupkg
+*.snupkg
+packages/
+
+# ASP.NET Core local secrets and environment overrides
+secrets.json
+appsettings.Local.json
+
+# OS files
+.DS_Store
+Thumbs.db

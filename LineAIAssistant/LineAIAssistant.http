@@ -1,0 +1,33 @@
+@LineAIAssistant_HostAddress = http://localhost:5181
+
+GET {{LineAIAssistant_HostAddress}}/health
+Accept: application/json
+
+###
+
+POST {{LineAIAssistant_HostAddress}}/api/webhook
+Content-Type: application/json
+X-Line-Signature: replace-with-valid-signature
+
+{
+	"destination": "Uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+	"events": [
+		{
+			"type": "message",
+			"message": {
+				"id": "1234567890",
+				"type": "text",
+				"text": "幫我新增明天上午 10 點開會的待辦"
+			},
+			"replyToken": "reply-token",
+			"timestamp": 1743235200000,
+			"webhookEventId": "01HTESTEVENT0000000000000000",
+			"source": {
+				"type": "user",
+				"userId": "Uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+			}
+		}
+	]
+}
+
+###
